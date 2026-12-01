@@ -1,8 +1,19 @@
 #EXTM3U
 
+
+
+
+
+
+
+
+
+
+#EXTINF:-1, clover tv
+http://147.75.122.125:8000/play/a021/index.m3u8
+
 #EXTINF:-1, canela tv
 http://147.75.122.125:8000/play/a036/index.m3u8
-
 
 #EXTINF:-1, series clasic
 http://45.172.92.111:8000/play/a037/index.m3u8
