@@ -1,6 +1,7 @@
 #EXTM3U
 
-
+#EXTINF:-1, telerumba
+http://38.224.175.50:8000/play/a0mb/index.m3u8
 
 #EXTINF:-1, canal otanche 
 http://200.69.92.222:8000/play/a02k/index.m3u8
