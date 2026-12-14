@@ -1,5 +1,36 @@
 #EXTM3U
 
+
+
+
+
+
+
+
+#EXTINF:-1, apolo tv 
+http://38.226.49.253:8000/play/a0g8/index.m3u8
+
+#EXTINF:-1,wtv
+http://13.140.226.5:8000/play/WTV/index.m3u8
+
+#EXTINF:-1,vision tv 
+http://13.140.226.5:8000/play/VISIONTV/index.m3u8
+
+#EXTINF:-1,turbomix
+http://13.140.226.5:8000/play/TURBOMIX/index.m3u8
+
+#EXTINF:-1, telesystwm
+http://13.140.226.5:8000/play/TELESYSTEM/index.m3u8
+
+#EXTINF:-1, monitor tv 
+http://13.140.226.5:8000/play/MONITORTV/index.m3u8
+
+#EXTINF:-1, mactv
+http://13.140.226.5:8000/play/MACTV/index.m3u8
+
+#EXTINF:-1,hoy peru tv 
+http://13.140.226.5:8000/play/HOYPERUTV/index.m3u8
+
 #EXTINF:-1, aura tv 
 http://13.140.226.5:8000/play/AURATV/index.m3u8
 
