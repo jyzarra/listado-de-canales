@@ -1,6 +1,7 @@
 #EXTM3U
 
-
+#EXTINF:-1, aura tv 
+http://13.140.226.5:8000/play/AURATV/index.m3u8
 
 #EXTINF:-1, nova tv
 http://38.191.190.2:8000/play/a16g/index.m3u8
